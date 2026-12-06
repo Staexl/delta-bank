@@ -1,0 +1,13 @@
+accountNumber,holderName,email,phone,type,status,balance,openedOn,closedOn
+1000000001,Omar El Atty,omar.elatty@example.com,+201001234567,CHECKING,ACTIVE,7665.04,2026-04-15,
+1000000002,Nadia Fouad,n.fouad@aucegypt.edu,01099887766,SAVINGS,ACTIVE,503532.94,2026-04-15,
+1000000003,Karim Mansour,karim.mansour@example.com,01233445566,CHECKING,ACTIVE,69417.96,2026-04-16,
+1000000004,Yasmine Adel,yasmine.adel@example.com,+201555667788,SAVINGS,ACTIVE,32514.24,2026-04-16,
+1000000005,Hossam Nabil,h.nabil@example.com,01011223344,CHECKING,FROZEN,3201.10,2026-04-15,
+1000000006,Mariam Saad,mariam.saad@example.com,01277889900,SAVINGS,ACTIVE,14913.52,2026-04-14,
+1000000007,Anne-Marie O'Brien,am.obrien@example.co.uk,+447700900123,CHECKING,ACTIVE,4974.56,2026-04-13,
+1000000008,Tarek Zaki,tarek.zaki@example.com,01066554433,SAVINGS,ACTIVE,22601.78,2026-04-14,
+1000000009,Salma Hegazy,salma.hegazy@example.com,01122334455,CHECKING,ACTIVE,7767.96,2026-04-15,
+1000000010,Youssef Barakat,y.barakat@example.com,+201223334444,SAVINGS,ACTIVE,14096.43,2026-04-15,
+1000000011,Dina Shafik,dina.shafik@example.com,01555443322,CHECKING,ACTIVE,14022.23,2026-04-15,
+1000000012,Hazem Lotfy,hazem.lotfy@example.com,01099001122,CHECKING,CLOSED,0.00,2026-04-14,2026-07-20

@@ -1,0 +1,5 @@
+# Build output and the local bank (real accounts with password hashes) stay on the machine.
+build/
+data/
+*.class
+*.jar
